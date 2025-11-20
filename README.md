@@ -154,7 +154,7 @@ See the `LICENSE` file for usage terms.
 
 ## 👤 Author
 
-**DemonLion (0xDL01)**
+**(0xDL01)**
 
 Building multi‑domain threat detection systems that push AI beyond traditional boundaries, with a mission to bring **real safety**, **real intelligence**, and **real precision** to extreme environments.
 
