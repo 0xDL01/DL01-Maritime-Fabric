@@ -52,7 +52,7 @@ DL01_Threat_Detection_System/
 
 ## 🌊 Overview
 
-Mythos Overwatch provides:
+DL01 Overwatch provides:
 
 ### **✔ Live Global Hazard Monitoring**
 
