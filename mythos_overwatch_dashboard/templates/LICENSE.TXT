@@ -1,0 +1,17 @@
+Copyright (c) 2025 DemonLion (Mythos Overwatch)
+
+All rights reserved.
+
+This repository contains unpublished research code and system architecture for the
+Mythos Overwatch multi-agent threat detection system.
+
+Permission is hereby granted to:
+- View this code for review, collaboration, or evaluation purposes.
+
+You may NOT, without explicit written permission from the author:
+- Copy, modify, distribute, or sublicense this code or any derivative work,
+- Use any part of this system in a commercial product or service,
+- Claim ownership, authorship, or patent over any part of this design.
+
+This project may later release a separate open-source, restricted, or commercial
+version under a different license. Until then, all rights remain reserved.
