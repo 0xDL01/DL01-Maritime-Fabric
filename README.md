@@ -160,4 +160,4 @@ Building multi‑domain threat detection systems that push AI beyond traditional
 
 ---
 
-If you want a GitHub‑optimised badge version, a shorter public version, or a private extended version for investors/funding — tell me.
+ investors/funding — contact 1inmillionrichi@protonmail.com.
