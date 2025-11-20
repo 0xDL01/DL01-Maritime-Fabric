@@ -1,4 +1,4 @@
-# 🛰️ DL01 Overwatch
+# 🛰️ DL01 maritime-Fabric
 ![IMG_8313](https://github.com/user-attachments/assets/06fe8fd5-0b90-4a88-bafd-809c3424a5e1)
 ![IMG_8311](https://github.com/user-attachments/assets/3a86eff3-cefd-49f3-a38e-f152c3e24d7e)
 
@@ -6,7 +6,7 @@
 
 ### **Multi‑Agent Maritime Threat Detection System**
 
-Mythos Overwatch is a **distributed multi‑agent threat detection and decision‑support system** built to assist vessels during extreme conditions such as:
+DL01- maritime fabric is a **distributed multi‑agent threat detection and decision‑support system** built to assist vessels during extreme conditions such as:
 
 * Typhoons & severe wind systems
 * Flood‑risk environments
@@ -14,7 +14,7 @@ Mythos Overwatch is a **distributed multi‑agent threat detection and decision�
 * (Upcoming) Drone threat detection
 * (Upcoming) Weapon‑signal & RF disturbance detection
 
-Built on top of the **Mythos Fabric**, this system processes live global hazard data, fuses signals from multiple agents, and provides clear decision recommendations — especially for panic‑situation scenarios where human judgment is stressed.
+Built on top of the **DL01 Fabric**, this system processes live global hazard data, fuses signals from multiple agents, and provides clear decision recommendations — especially for panic‑situation scenarios where human judgment is stressed.
 
 ---
 
@@ -23,7 +23,7 @@ Built on top of the **Mythos Fabric**, this system processes live global hazard 
 ```
 DL01_Threat_Detection_System/
 │
-├── mythos_fabric/                # Backend AI Fabric (agents, bus, logic)
+├── DL01_fabric/                # Backend AI Fabric (agents, bus, logic)
 │   ├── agents/
 │   │   ├── typhoon_agent.py
 │   │   ├── flood_agent.py
@@ -34,7 +34,7 @@ DL01_Threat_Detection_System/
 │   ├── config.py
 │   └── README.md
 │
-├── mythos_overwatch_dashboard/   # Frontend Hazard Console
+├── DL01_owatch_dashboard/   # Frontend Hazard Console
 │   ├── templates/
 │   │   └── index.html
 │   ├── static/
@@ -52,7 +52,7 @@ DL01_Threat_Detection_System/
 
 ## 🌊 Overview
 
-DL01 Overwatch provides:
+DL01 Maritime Fabric provides:
 
 ### **✔ Live Global Hazard Monitoring**
 
@@ -73,7 +73,7 @@ More advanced mathematics (survival probability, turning radius modelling, real�
 
 ### **✔ Multi‑Agent Architecture**
 
-Mythos Fabric uses a fully modular message bus:
+DL01 Fabric uses a fully modular message bus:
 
 * Agents communicate via topics (`typhoon.alert`, `flood.alert`, `vessel.advice`, etc.)
 * No blocking calls — asynchronous hazard reasoning
@@ -117,7 +117,7 @@ These modules will remain **private / air‑gapped** until validated and ethical
 
 ## 🖥️ Running the System
 
-### **Backend (Mythos Fabric)**
+### **Backend (DL01 Fabric)**
 
 ```bash
 cd mythos_fabric
@@ -128,7 +128,7 @@ python -m examples.run_demo
 ### **Dashboard (Hazard Console)**
 
 ```bash
-cd mythos_overwatch_dashboard
+cd DL01_owatch_dashboard
 python app.py
 ```
 
