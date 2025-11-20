@@ -1,5 +1,7 @@
 # 🚢 **DL01 Maritime Fabric**
 
+![IMG_8316](https://github.com/user-attachments/assets/660a708f-dddb-487b-bf09-a82410a0a8e1)
+
 ### Multi‑Agent Maritime Threat Intelligence & Survival System
 
 DL01 Maritime Fabric is a multi‑agent, real‑time maritime threat detection and decision‑support system built under the DemonLion DL01 framework. It combines environmental intelligence, vessel‑aware navigation logic, and future RF‑based drone/weapon threat modules into a unified, high‑speed fabric.
