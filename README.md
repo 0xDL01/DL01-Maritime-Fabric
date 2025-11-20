@@ -21,7 +21,7 @@ Built on top of the **Mythos Fabric**, this system processes live global hazard 
 ## 🔧 Project Structure
 
 ```
-Mythos_Threat_Detection_System/
+DL01_Threat_Detection_System/
 │
 ├── mythos_fabric/                # Backend AI Fabric (agents, bus, logic)
 │   ├── agents/
