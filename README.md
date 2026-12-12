@@ -103,7 +103,6 @@ Operational use must be validated with real‑world maritime engineers, vessel e
 
 ## © Nabharaj R Sawant DL01
 
-Built under the DemonLion transformation — precise, powerful, and execution‑focused.
 
-For private access, collaboration, or research usage, request permission directly via DL01 channels.
+
 
